@@ -1,2 +1,2 @@
-# Challenge_3_Telecom_X
-Proyecto "Churn de Clientes parte 2".  La empresa quiere anticiparse al problema de la cancelación, desarrollar modelos predictivos capaces de prever qué clientes tienen  mayor probabilidad de cancelar sus servicios.
+# Challenge 3 Telecom X parte 2
+Telecom X es una empresa de telecomunicaciones y se trabajará en un proyecto específico de evasión de clientes. La empresa se está enfrentando a un alto índice de evasión de clientes, aún no han identificado el problema de esta evasión y necesita comprender los factores que llevan a la pérdida de clientes. La empresa quiere anticiparse al problema de la cancelación, desarrollar modelos predictivos capaces de prever qué clientes tienen  mayor probabilidad de cancelar sus servicios.
